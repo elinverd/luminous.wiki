@@ -9,8 +9,7 @@ First of all, we need to update the project version in the following files:
 
 Run the following: 
 
-- `cd assets && npm install`
-- `mix assets.build`
+- `ork build`
 
 Then, commit and push the changes. 
 
