@@ -15,4 +15,4 @@ Then, commit and push the changes.
 
 Finally, to publish the package to [`hex.pm`](https://hex.pm/packages/luminous): 
 
-- `mix hex.publish`
+- `ork publish`
