@@ -9,7 +9,7 @@ First of all, we need to update the project version in the following files:
 
 Run the following: 
 
-- `ork build`
+- `ork deps build`
 
 Then, commit and push the changes. 
 
